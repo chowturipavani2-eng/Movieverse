@@ -1,24 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MovieVerse</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieVerse</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <header>
-       <h1>MovieVerse</h1>
-      <div class="search-box">
-        <input id="searchinput" placeholder="search movies">
-        <button id="searchBtn">search</button>
-      </div>
-   </header>
-   <main>
-      <div class="movie container">
+    <header>
+        <h1>MovieVerse</h1>
+        <a href="favorites.html">
 
-      </div>
-   </main>
-  <script src="script.js"></script>
+Favorites
+
+</a>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Movies">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+    <main>
+    <div id="loader" class="loader">
+        Loading...
+         <!-- <div class="spinner"></div> -->
+    </div>
+     <div id="moviesContainer">
+
+     </div>
+    <div class="pagination">
+        <button id="prevBtn">Previous</button>
+        <span id="pageNumber">1</span>
+        <button id="nextBtn">Next</button>
+    </div>
+
+    </main>
+<script src="script.js"></script>    
 </body>
 </html>
