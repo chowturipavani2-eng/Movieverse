@@ -136,7 +136,7 @@ This project consumes data from a Movie API.
 Replace your API key inside the JavaScript file.
 
 ```javascript
-const API_KEY = "YOUR_API_KEY";
+const API_KEY = "26b9ad21";
 ```
 
 ---
